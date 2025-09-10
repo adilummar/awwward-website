@@ -1,0 +1,19 @@
+import React from "react";
+import NavBar from "./components/NavBar";
+import HeroSection from "./sections/HeroSection";
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/all";
+import MessageSection from "./sections/MessageSection";
+
+const App = () => {
+  gsap.registerPlugin(ScrollTrigger);
+  return (
+    <main>
+      <NavBar />
+      <HeroSection />
+      <MessageSection />
+    </main>
+  );
+};
+
+export default App;
